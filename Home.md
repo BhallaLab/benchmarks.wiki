@@ -1,1 +1,4 @@
-Welcome to the benchmarks wiki!
+Following benchmarks are available:
+
+- [[Rallpacks]]
+- [[SWC Networks]]
